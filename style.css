@@ -3,7 +3,6 @@ header{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 2px;
   
 }
 
@@ -18,40 +17,21 @@ nav a {
 }
 
 main{
-    width: 20vw;
-    border-radius: 5px;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-    align-items: center;
+   width: 100%;
+   border-radius: 5px;
+   display: flex;
+   flex-direction: row;
+   justify-content: space-around;
+   align-items: center;
+
 }    
-
-
-
-article{
-    display: flex;
-    flex-direction: column;
-    justify-content: space-around;
-    align-items: center;
-    border-radius: 5px;
-    padding: 7px;
-    margin-left: 11%;
-    margin-right: -5%;
-}
-
-article img{
-    width: 30vw;
-    height: 20vw;
-    border-radius: 30px;
-}
-
 
 
 
 body{
     margin: 0;
     background-color: #f3f2ff;
-    min-height: 100vh;
+    min-height: 90vh;
     display: flex;
     flex-direction: column;
 
@@ -61,43 +41,87 @@ body{
     margin:50%;
 }
 
-.main-knappen{
-    text-align: center;
-    background-color: black;
-    border-radius: 30px;
-    margin-left: 46%;
-    margin-right: 46%;
-    padding: 5px;
-    margin-top: 2%;
-    margin-bottom: 4%;
-    
-    
-    
-
-}
-
-.main-knappen a{
-    color: white;
-}
-
-footer{
-    background-color: #3D2B7A;
-    padding: 30px;
-    text-align: center;
-    
-}
-
-footer a{
-    color: white;
-}
 
 h2{
-    margin-left: 3%;
+    margin-left: 5%;
 }
 
 h3{
-    margin-left: 3%;
+    margin-left: 5%;
 
 }
+
+.Första-bild img{
+    width: 105%;
+    height: 205px;
+    border-radius: 30px;
+    
+
+
+
+}
+
+.Mitten-bild img{
+    width: 105%;
+    height: 205px;
+    border-radius: 30px;
+    margin-bottom: 20%;
+  
+    
+   
+}
+
+.Sista-bild img{
+    width: 98%;
+    height: 200px;
+    border-radius: 30px;
+
+    
+
+
+}
+
+h4{
+    margin-left: 9%;
+}
+
+.main-knappen{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 23%;
+}
+
+.main-knappen a {
+    background-color: black;
+    color: white;
+    border-radius: 30px;
+    padding: 5px;
+   
+}
+
+
+footer {
+    background-color: #3D2B7A;
+    color: white;
+    text-align: center;
+    padding: 32px;
+}
+
+footer p {
+    margin: 0;
+}
+
+footer a {
+    color: white;
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
 
 
