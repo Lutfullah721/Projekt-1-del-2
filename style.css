@@ -55,10 +55,10 @@ h3{
     width: 105%;
     height: 205px;
     border-radius: 30px;
-    
+}
 
-
-
+.Första-bild a{
+    color: black;
 }
 
 .Mitten-bild img{
@@ -95,8 +95,8 @@ h4{
 .main-knappen a {
     background-color: black;
     color: white;
-    border-radius: 30px;
-    padding: 5px;
+    border-radius: 20px;
+    padding: 8px;
    
 }
 
